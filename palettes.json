@@ -6,5 +6,9 @@
     "zissou1": {
         "name": "zissou1",
         "colors": ["#3b9ab2", "#78b7c5", "#ebcc2a", "#e1af00", "#f21a00"]
+    },
+    "redballoon": {
+        "name": "redballoon",
+        "colors": ["#000000", "#e72300", "#707070", "#45b8ff", "#c8c8c8"]
     }
 }
