@@ -1,0 +1,10 @@
+{
+    "aquatic": {
+        "name": "aquatic",
+        "colors": ["#00c0bc", "#8455a3", "#b01026", "#ffcd5c"]
+    },
+    "zissou1": {
+        "name": "zissou1",
+        "colors": ["#3b9ab2", "#78b7c5", "#ebcc2a", "#e1af00", "#f21a00"]
+    }
+}
