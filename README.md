@@ -1,7 +1,7 @@
 # palettes
 A collection of my favorite color palettes for plots. These are mostly for categorical data rather than sequential, where you can have more fun without weakening your data presentation. Scroll down for a list of the palettes.
 
-![Color Swatches](swatches_all.png "Color Swatches")
+![Color Swatches](./assets/swatches_all.png "Color Swatches")
 
 A brief explanation:
 - aquatic: Originally created for my thesis as an alternative to the default matlab/matplotlib colors. Fully readable in greyscale or with any colorblindness, optimized for IEEE print standards.
