@@ -36,8 +36,8 @@ def test_style():
         plot_colored_lines(ax)
         legend = ax.legend()
 
-        desktop_path = Path.home() / "Desktop" / "test_plot.png"
-        plt.savefig(desktop_path, bbox_extra_artists=[legend])
+        # desktop_path = Path.home() / "Desktop" / "test_plot.png"
+        # plt.savefig(desktop_path, bbox_extra_artists=[legend])
         plt.close()
 
     except Exception as e:

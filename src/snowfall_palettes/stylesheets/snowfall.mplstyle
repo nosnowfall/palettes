@@ -14,8 +14,8 @@ mathtext.fontset : cm
 # layout and save adjustments
 
 figure.constrained_layout.use : True
-savefig.pad_inches : layout
-figure.dpi : 300.0
+savefig.pad_inches : 0.1
+figure.dpi : 100.0
 savefig.dpi : 300.0
 
 # ------------------------
@@ -57,8 +57,8 @@ ytick.right : True
 
 legend.markerscale : 0.5
 legend.linewidth : 1.0
-legend.fontsize : 'small'
-legend.title_fontsize : 'medium'
+legend.fontsize : small
+legend.title_fontsize : medium
 legend.handlelength : 1.5
 legend.handletextpad : 0.5
 legend.columnspacing : 1.5

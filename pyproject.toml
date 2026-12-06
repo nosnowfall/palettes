@@ -3,9 +3,9 @@ name = "snowfall-palettes"
 dynamic = ["version"]
 description = "a collection of color palettes and mpl style sheets"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.12"
 dependencies = [
-    "matplotlib",
+    "matplotlib>=3.11",
     "numpy",
 ]
 license = "Apache-2.0 OR MIT"
