@@ -1,0 +1,3 @@
+# turns off gridlines
+
+axes.grid : False

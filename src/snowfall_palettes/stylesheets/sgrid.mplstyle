@@ -1,0 +1,13 @@
+# add solid (major) and dashed (minor) grid lines
+# minor gridlines are on by default
+
+# grid lines
+axes.grid : True
+axes.grid.which : both
+axes.axisbelow : True
+grid.major.linestyle : -
+grid.minor.linestyle : --
+grid.color : k
+grid.major.alpha: 0.7
+grid.minor.alpha : 0.3
+grid.linewidth : 0.5

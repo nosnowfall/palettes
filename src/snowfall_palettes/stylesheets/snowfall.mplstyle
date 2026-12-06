@@ -1,0 +1,65 @@
+# base style sheet
+
+
+# ------------------------
+# font from scienceplots no-latex
+
+text.usetex : False
+font.serif : STIXGeneral
+font.family : serif
+axes.formatter.use_mathtext : True
+mathtext.fontset : cm
+
+# ------------------------
+# layout and save adjustments
+
+figure.constrained_layout.use : True
+savefig.pad_inches : layout
+figure.dpi : 300.0
+savefig.dpi : 300.0
+
+# ------------------------
+# default line widths
+
+axes.linewidth : 1
+grid.linewidth : 0.5
+lines.linewidth : 1.5
+lines.markersize : 3
+
+# ------------------------
+# line cyclers
+
+axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':']) * cycler(color='okabe_ito'))
+
+# ------------------------
+# tick marks and axes
+
+# Set x axis
+xtick.direction : in
+xtick.major.size : 5
+xtick.major.width : 1
+xtick.minor.size : 2.5
+xtick.minor.width : 0.5
+xtick.minor.visible : True
+xtick.top : True
+
+# Set y axis
+ytick.direction : in
+ytick.major.size : 5
+ytick.major.width : 1
+ytick.minor.size : 2.5
+ytick.minor.width : 0.5
+ytick.minor.visible : True
+ytick.right : True
+
+# -------------------------
+# legend stuff
+
+legend.markerscale : 0.5
+legend.linewidth : 1.0
+legend.fontsize : 'small'
+legend.title_fontsize : 'medium'
+legend.handlelength : 1.5
+legend.handletextpad : 0.5
+legend.columnspacing : 1.5
+legend.labelspacing : 0.3

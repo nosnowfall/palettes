@@ -1,15 +1,23 @@
 [project]
-name = "palettes"
+name = "snowfall-palettes"
 dynamic = ["version"]
 description = "a collection of color palettes and mpl style sheets"
 readme = "README.md"
 requires-python = ">=3.8"
+dependencies = [
+    "matplotlib",
+    "numpy",
+]
 license = "Apache-2.0 OR MIT"
 authors = [ { name = "nosnowfall" } ]
 
 [tool.hatch.version]
-path = "src/palettes/__init__.py"
+path = "src/snowfall_palettes/__init__.py"
 
 [project.urls]
 Documentation = "https://github.com/nosnowfall/palettes"
 "Source code" = "https://github.com/nosnowfall/palettes"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

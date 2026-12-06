@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/snowfall_palettes/__init__.py
+src/snowfall_palettes/palettes.py
+src/snowfall_palettes.egg-info/PKG-INFO
+src/snowfall_palettes.egg-info/SOURCES.txt
+src/snowfall_palettes.egg-info/dependency_links.txt
+src/snowfall_palettes.egg-info/requires.txt
+src/snowfall_palettes.egg-info/top_level.txt
