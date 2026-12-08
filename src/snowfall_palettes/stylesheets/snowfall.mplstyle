@@ -27,9 +27,10 @@ lines.linewidth : 1.5
 lines.markersize : 3
 
 # ------------------------
-# line cyclers
+# line cyclers and color
 
 axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':']) * cycler(color='okabe_ito'))
+image.cmap : viridis
 
 # ------------------------
 # tick marks and axes
