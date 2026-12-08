@@ -1,5 +1,8 @@
 # palettes
-A collection of my favorite color palettes for plots. These are mostly for categorical data rather than sequential, where you can have more fun without weakening your data presentation. Scroll down for a list of the palettes.
+A collection of my favorite color palettes and presets for plots. 
+
+## the palettes
+These are mostly for categorical data rather than sequential, where you can have more fun without weakening your data presentation. Scroll down for a list of the palettes.
 
 ![Color Swatches](./assets/swatches_all.png "Color Swatches")
 
@@ -11,3 +14,10 @@ A brief explanation:
 - bonfire: Warm colors for diverging datasets.
 - sunset: The default colors from Viz Palette, which I used to design several of these sets. Like the magma colormap but with a little more blue.
 - royal alcazar: Constructed from a photo I took of the Royal Alcázar in Seville.
+
+## the presets
+Heavily inspired by *scienceplots*, IEEE guidelines, and classic datasheet figures, these presets are designed for maximum accessibility.
+
+The 'snowfall' preset rotates color (okabe-ito) and then linestyle. The 'grayscale' stylesheet replaces okabe-ito with four linestyles in varying lightness. Each may be paired with one of 'sgrid', 'dgrid', or 'nogrid' (plus any other customizations).
+
+![snowfall](./assets/test_plot.png) ![grayscale](./assets/test_plot2.png)
