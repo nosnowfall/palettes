@@ -29,7 +29,7 @@ lines.markersize : 3
 # ------------------------
 # line cyclers and color
 
-axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':']) * cycler(color='okabe_ito'))
+axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':', '-', '--', '-.', ':']) + cycler(color='okabe_ito'))
 image.cmap : viridis
 
 # ------------------------
