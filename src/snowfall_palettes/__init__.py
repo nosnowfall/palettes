@@ -5,7 +5,7 @@ This module is a set of customized color palettes and matplotlib stylesheets for
 
 Author: nosnowfall
 
-Version: 0.1.0, 2026-12-05
+Version: 0.1.1, 2026-12-17
 
 License: Apache/MIT
 
@@ -21,10 +21,9 @@ TO DO LIST:
 - a scattersytle
 - adjustments for jupyter notebooks
 - different defaults for log plots
-- a 'greyscale' option to override colors using more linestyles
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 import matplotlib as mpl
 
 import snowfall_palettes
