@@ -8,6 +8,6 @@ axes.axisbelow : True
 grid.major.linestyle : -
 grid.minor.linestyle : --
 grid.color : k
-grid.major.alpha: 0.7
-grid.minor.alpha : 0.3
+grid.major.alpha: 0.4
+grid.minor.alpha : 0.2
 grid.linewidth : 0.5
