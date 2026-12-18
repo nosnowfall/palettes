@@ -2,3 +2,4 @@
 
 axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':']) + cycler(color='sp_grays'))
 image.cmap : Greys
+lines.linewidth: 1
