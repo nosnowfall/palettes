@@ -7,8 +7,8 @@ axes.grid.which : both
 axes.axisbelow : True
 grid.major.linestyle : --
 grid.minor.linestyle : :
-grid.color : '#909090'
-grid.minor.color : '#a0a0a0'
+grid.color : 909090
+grid.minor.color : a0a0a0
 grid.minor.alpha : 1.0
 grid.major.alpha : 1.0
 grid.linewidth : 0.5
