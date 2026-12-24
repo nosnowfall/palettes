@@ -5,7 +5,7 @@ This module is a set of customized color palettes and matplotlib stylesheets for
 
 Author: nosnowfall
 
-Version: 0.1.1, 2026-12-17
+Version: 0.2.0, 2026-12-24
 
 License: Apache/MIT
 
@@ -20,7 +20,6 @@ TO DO LIST:
 ----------------
 - a scattersytle
 - adjustments for jupyter notebooks
-- different defaults for log plots
 """
 
 __version__ = "0.1.1"

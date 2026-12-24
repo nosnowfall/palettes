@@ -20,7 +20,7 @@ mathtext.fontset : dejavusans
 
 figure.constrained_layout.use : True
 savefig.pad_inches : 0.1
-figure.dpi : 100.0
+figure.dpi : 300.0
 savefig.dpi : 300.0
 
 # ------------------------
@@ -59,7 +59,7 @@ ytick.minor.visible : True
 ytick.right : True
 
 # axis tick formatters
-axes.formatter.limits : [-5, 6]
+axes.formatter.limits : -5, 6
 axes.formatter.min_exponent : 4
 axes.formatter.useoffset : True
 axes.formatter.offset_threshold : 4
