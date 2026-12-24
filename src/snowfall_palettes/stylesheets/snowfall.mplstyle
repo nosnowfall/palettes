@@ -5,10 +5,15 @@
 # font from scienceplots no-latex
 
 text.usetex : False
-font.serif : STIXGeneral
-font.family : serif
+font.sans-serif : DejaVu Sans
+font.family : sans-serif
+font.style : normal
+font.variant : normal
+font.weight : normal
+font.stretch : normal
+font.size : 10.0
 axes.formatter.use_mathtext : True
-mathtext.fontset : cm
+mathtext.fontset : dejavusans
 
 # ------------------------
 # layout and save adjustments
@@ -23,13 +28,13 @@ savefig.dpi : 300.0
 
 axes.linewidth : 1
 grid.linewidth : 0.5
-lines.linewidth : 1
+lines.linewidth : 1.5
 lines.markersize : 3
 
 # ------------------------
 # line cyclers and color
 
-axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':', '-', '--', '-.', ':']) + cycler(color='sp_okabe-ito-modified'))
+axes.prop_cycle : ( cycler('ls', ['-', '--', '-.', ':']) * cycler(color='sp_kblind'))
 image.cmap : viridis
 
 # ------------------------
@@ -52,6 +57,12 @@ ytick.minor.size : 2.5
 ytick.minor.width : 0.5
 ytick.minor.visible : True
 ytick.right : True
+
+# axis tick formatters
+axes.formatter.limits : [-5, 6]
+axes.formatter.min_exponent : 4
+axes.formatter.useoffset : True
+axes.formatter.offset_threshold : 4
 
 # -------------------------
 # legend stuff

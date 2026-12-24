@@ -45,7 +45,7 @@ def test_style():
 def test_grays():
     spa.use_style(["grayscale", "sgrid"])
     np.random.seed(9091)
-    dt = .01; fs=100.
+    dt = .01; fs=40000.
     t = np.arange(0,10,dt)
     y = 10. * np.sin(2*np.pi*2.5*t) + 3*np.cos(2*np.pi*10*t)
     y = y + 0.5*np.random.randn(*t.shape)
@@ -56,6 +56,7 @@ def test_grays():
     ax1.psd(y, NFFT=len(t)//2, noverlap=len(t)//4, Fs=fs)
     ax1.psd(y, NFFT=len(t)//4, noverlap=len(t)//8, Fs=fs)
     test2path = Path.cwd() / "assets" / "test_plot2.png" # / "Desktop" / "test_plot.png"
+    ax1.set_xscale('log')
     print(test2path)
     plt.savefig(test2path)
     plt.close()
